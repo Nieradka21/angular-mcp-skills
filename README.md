@@ -14,7 +14,7 @@ As skills são sincronizadas automaticamente todo dia com o repositório oficial
 No Claude Code:
 
 ```
-/plugin marketplace add <seu-usuario>/angular-claude-plugin
+/plugin marketplace add Nieradka21/angular-mcp-skills
 /plugin install angular@angular-tools
 ```
 
@@ -26,7 +26,7 @@ Adicione ao `.claude/settings.json` do repositório (ou ao `~/.claude/settings.j
 {
   "extraKnownMarketplaces": {
     "angular-tools": {
-      "source": { "source": "github", "repo": "<seu-usuario>/angular-claude-plugin" }
+      "source": { "source": "github", "repo": "Nieradka21/angular-mcp-skills" }
     }
   },
   "enabledPlugins": {
