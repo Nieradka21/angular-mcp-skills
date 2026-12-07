@@ -1,0 +1,17 @@
+{
+  "name": "angular-tools",
+  "owner": { "name": "Ivan Nieradka" },
+  "metadata": {
+    "description": "Marketplace com o plugin Angular para Claude Code (skills oficiais + MCP do Angular CLI)."
+  },
+  "plugins": [
+    {
+      "name": "angular",
+      "source": "./plugins/angular",
+      "description": "Skills oficiais do Angular (angular-developer, angular-new-app) e o servidor MCP do Angular CLI.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["angular", "frontend", "mcp", "skills"]
+    }
+  ]
+}

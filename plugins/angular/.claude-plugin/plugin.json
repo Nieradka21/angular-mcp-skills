@@ -1,0 +1,8 @@
+{
+  "name": "angular",
+  "version": "1.0.0",
+  "description": "Skills oficiais do Angular (github.com/angular/skills) e o servidor MCP do Angular CLI, sempre disponíveis no Claude Code.",
+  "author": { "name": "Ivan Nieradka" },
+  "license": "MIT",
+  "keywords": ["angular", "frontend", "mcp", "skills"]
+}
